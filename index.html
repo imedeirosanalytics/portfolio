@@ -61,6 +61,8 @@ nav a:hover{color:var(--acc)}
 .intro .role{margin-top:10px;font-size:clamp(19px,2vw,24px);font-weight:500;color:var(--acc)}
 .mini{font-size:13px;font-weight:600;color:var(--mute);margin:0 0 10px}
 .skills{margin-top:28px}
+.roles{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.roles li{font-weight:500}
 .skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .skills li{font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
 .skills li b{font-weight:600}
@@ -159,6 +161,12 @@ dl.facts dd{margin:0;font-size:15px}
 .edu ul{margin:0;padding-left:18px}
 @media(max-width:640px){.job{grid-template-columns:minmax(0,1fr)}}
 
+/* about */
+#sobre{background:var(--bg);border-top:1px solid var(--line)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 56px}
+.about-body{display:grid;gap:16px;font-size:17px;max-width:68ch}
+.about-body .facts{margin-top:8px}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
 /* chat */
 #perguntar{background:var(--soft);border-block:1px solid var(--line)}
 .chat-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px}
@@ -202,6 +210,7 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:13px;display:flex;
   <a class="me" href="#hero"><i aria-hidden="true"></i>Isabela Medeiros</a>
   <a href="#projetos">Projetos</a>
   <a href="#experiencia">Experiência</a>
+  <a href="#sobre">Sobre</a>
   <a href="#perguntar">Perguntar à IA</a>
   <a href="#contato">Contato</a>
 </div></nav>
@@ -219,7 +228,7 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:13px;display:flex;
       </div>
     </div>
     <dl class="facts" aria-label="Resumo para recrutadores">
-      <div><dt>Disponível para</dt><dd>Vagas júnior e pleno em dados, BI e automação · projetos freelance</dd></div>
+      <div><dt>Cargos que busco</dt><dd><ul class="roles"><li>Analista de Dados / BI</li><li>Analista de Automação de Processos (RPA)</li><li>Desenvolvedora Júnior · Python, JavaScript e Apps Script</li><li>Analista de Risco e Prevenção a Fraude</li></ul></dd></div>
       <div><dt>Onde</dt><dd>Belo Horizonte · remoto, híbrido ou presencial · CLT ou PJ</dd></div>
       <div><dt>Formação</dt><dd>Análise e Desenvolvimento de Sistemas · Una · 2025</dd></div>
       <div><dt>Idiomas</dt><dd>Português nativo · inglês e espanhol básicos</dd></div>
@@ -248,6 +257,18 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:13px;display:flex;
     <div><h3>Formação</h3><p>Tecnólogo em Análise e Desenvolvimento de Sistemas<br>Centro Universitário Una · mar/2023 a jul/2025</p></div>
     <div><h3>Cursos</h3><ul><li>Power BI + SQL Server</li><li>Lógica de Programação para Análise de Dados</li><li>Java: Programação Orientada a Objetos</li><li>Introdução à Cibersegurança</li></ul></div>
     <div><h3>Como uso IA no trabalho</h3><p>Claude e ChatGPT para estruturar processos, escrever e revisar scripts e montar ferramentas internas.</p></div>
+  </div>
+</div></section>
+
+<section id="sobre" class="band"><div class="wrap about">
+  <h2>Sobre mim</h2>
+  <div class="about-body">
+    <p>Sou de Belo Horizonte. Antes de entrar em dados, passei uma temporada viajando como nômade e fazendo voluntariado, e foi no atendimento e no pós-venda de turismo que comecei a usar planilhas e indicadores para resolver problemas do dia a dia.</p>
+    <p>Gosto de entender como as coisas funcionam por dentro, de automatizar o que é repetitivo e de fazer coisas com as mãos. Este site, por exemplo, foi escrito em HTML, CSS e JavaScript, sem framework.</p>
+    <dl class="facts">
+      <div><dt>Cidade</dt><dd>Belo Horizonte, MG</dd></div>
+      <div><dt>Gosto de</dt><dd>Viajar, trabalhos manuais e aprender ferramentas novas</dd></div>
+    </dl>
   </div>
 </div></section>
 
@@ -333,7 +354,7 @@ const mo=new MutationObserver(()=>{colors();if(reduce)frame()});mo.observe(docum
 (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{build();requestAnimationFrame(frame)});
 
 /* ---------- skills ---------- */
-const SK=[['Power BI','DAX · Power Query'],['SQL','SQL Server'],['Python','pandas · Plotly · Streamlit'],['Excel avançado',''],['Google Apps Script','automações'],['ETL e modelagem',''],['Dashboards e KPIs',''],['Git e GitHub','']];
+const SK=[['Power BI','DAX · Power Query'],['SQL','SQL Server'],['Python','pandas · Plotly · Streamlit'],['Excel avançado',''],['Google Apps Script','automações'],['ETL e modelagem',''],['Dashboards e KPIs',''],['HTML, CSS e JavaScript',''],['Git e GitHub','']];
 $('skills').innerHTML=SK.map(([a,b])=>`<li><b>${esc(a)}</b>${b?`<span>${esc(b)}</span>`:''}</li>`).join('');
 
 /* ---------- hero background: faint chart, bars and code ---------- */
@@ -396,7 +417,7 @@ const Q=[
  {b:'Experiência, da mais recente',sql:"SELECT empresa, cargo, periodo\n  FROM experiencia\n ORDER BY inicio DESC;",cols:['empresa','cargo','periodo'],rows:[['FlyNow Corporativo','Analista de Operações e Sucesso do Cliente','mai/2026 – atual'],['Maxtrack','Analista de Suporte Júnior','jul/2025 – dez/2025'],['Open Gaming','Analista de Performance, Risco e Fraude','mar/2025 – mai/2026'],['Open Gaming','Analista de Operações – Suporte a Afiliados','mai/2024 – mar/2025'],['MaxMilhas','Técnico de Atendimento e Vendas','mai/2022 – mai/2024'],['Gi Group','Assistente Administrativo','fev/2022 – mai/2022']]},
  {b:'Achados dos projetos',sql:"SELECT projeto, achado\n  FROM projetos p\n  JOIN achados a USING (projeto_id)\n WHERE a.destaque;",cols:['projeto','achado'],rows:[['confeitaria','Resposta em até 5 min: 68% das conversas viram pedido'],['confeitaria','iFood: 37% dos pedidos, 17% do que sobra'],['vendas_b2b','Desconto de 15% derruba a margem sem aumentar volume'],['vendas_b2b','3 clientes concentram 31,7% da receita']]},
  {b:'Risco e fraude',sql:"SELECT atividade\n  FROM atividades\n WHERE area = 'risco e fraude';",cols:['atividade'],rows:[['Análise de grandes volumes de dados para identificar padrões, desvios e riscos'],['Criação e acompanhamento de dashboards em Power BI'],['Análise de transações e comportamentos para prevenir perdas e fraudes']]},
- {b:'Disponibilidade',sql:"SELECT tipo, modelo, status\n  FROM disponibilidade;",cols:['tipo','modelo','status'],rows:[['Vaga em dados, BI ou automação','Remoto ou BH · CLT ou PJ','aberta'],['Projeto freelance','Remoto','aberta']]}
+ {b:'Cargos que busco',sql:"SELECT cargo, nivel, prova\n  FROM cargos_alvo\n ORDER BY prioridade;",cols:['cargo','nivel','prova'],rows:[['Analista de Dados / BI','júnior · pleno','Power BI com DAX; dashboard em Python'],['Analista de Automação (RPA)','júnior','Apps Script na FlyNow; Python'],['Desenvolvedora Júnior','júnior','Este site; app em Streamlit'],['Analista de Risco e Fraude','júnior · pleno','Open Gaming, mar/2025 a mai/2026']]}
 ];
 let typing;
 function run(i){
@@ -426,7 +447,7 @@ document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()
 
 /* ---------- assistant ---------- */
 const CV_TXT=`Isabela Medeiros de Araujo. Analista de dados e automação. Belo Horizonte, MG. E-mail imedeiros.analytics@gmail.com. LinkedIn linkedin.com/in/isabela-medeiros-de-araujo. GitHub github.com/imedeirosanalytics.
-Busca: vagas júnior e pleno em dados, BI e automação (remoto, híbrido ou presencial em BH; CLT ou PJ) e projetos freelance de dashboards, automações, planilhas e análises.
+Cargos que busca: Analista de Dados/BI (júnior ou pleno), Analista de Automação de Processos/RPA (júnior), Desenvolvedora Júnior em Python, JavaScript e Apps Script, e Analista de Risco e Prevenção a Fraude (júnior ou pleno). Remoto, híbrido ou presencial em BH; CLT ou PJ. Também faz projetos freelance de dashboards, automações, planilhas e análises. Sobre ela: é de Belo Horizonte; antes de dados viajou como nômade fazendo voluntariado; gosta de viajar, de trabalhos manuais e de aprender ferramentas novas; fez este site em HTML, CSS e JavaScript.
 Competências: Power BI, DAX, Power Query, Excel avançado, ETL, dashboards e KPIs; SQL, SQL Server, Python (pandas, numpy, Plotly, Streamlit), Java e Google Apps Script; Git e GitHub; Zendesk e Trello.
 Experiência:
 - FlyNow Corporativo (agência de turismo), Analista de Operações e Sucesso do Cliente, mai/2026 até hoje: ferramentas internas em Google Apps Script (controle de vendas, plano de sucesso do cliente), feitas com apoio de IA; automação de relatórios e rotinas; jornada do cliente, reativação e recompra; operação da emissão ao pós-venda.
@@ -448,6 +469,7 @@ const CANNED={
  'Ela tem experiência com Power BI?':'Sim. Na Open Gaming, ela criou e acompanhou dashboards em Power BI para performance, risco e fraude. No portfólio, o projeto de vendas B2B mostra modelo em estrela, medidas em DAX e versionamento em PBIP.',
  'Que automações ela já fez?':'Na FlyNow, ela criou ferramentas internas em Google Apps Script, como um controle de vendas e um plano de sucesso do cliente, e automatizou relatórios e rotinas operacionais.',
  'Ela sabe SQL e Python?':'Sim. Ela usa SQL e SQL Server para consultas e extração de dados, e Python com pandas no dashboard da confeitaria, que tem segmentação de clientes e previsão de vendas. O próximo projeto dela, em janeiro, junta Python e SQL.',
+ 'Para quais cargos ela está disponível?':'Ela busca vagas de Analista de Dados ou BI, Analista de Automação de Processos, Desenvolvedora Júnior em Python, JavaScript e Apps Script, e Analista de Risco e Prevenção a Fraude, área em que trabalhou na Open Gaming.',
  'Ela aceita trabalho remoto?':'Sim. Ela está em Belo Horizonte e aceita vagas remotas, híbridas ou presenciais na região, em CLT ou PJ.'
 };
 const SUG=Object.keys(CANNED);

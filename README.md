@@ -2,7 +2,7 @@
 
 Site pessoal de portfólio: projetos de análise de dados e automação, experiência e contato.
 
-**No ar:** _link da Vercel_
+**No ar:** https://isabela-medeiros.vercel.app
 
 ## O que tem no site
 
