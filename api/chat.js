@@ -1,8 +1,8 @@
 // Assistente do portfólio: responde só com base no currículo.
 // Fica desligado até AI_CHAT_ENABLED=1 ser definido no projeto da Vercel.
 const CV = `Isabela Medeiros de Araujo. Analista de dados e automação. Belo Horizonte, MG. E-mail imedeiros.analytics@gmail.com. WhatsApp (31) 98204-6382. LinkedIn linkedin.com/in/isabela-medeiros-de-araujo. GitHub github.com/imedeirosanalytics.
-Busca: vagas júnior e pleno em dados, BI e automação (remoto, híbrido ou presencial em BH; CLT ou PJ) e projetos freelance de dashboards, automações, planilhas e análises.
-Competências: Power BI, DAX, Power Query, Excel avançado, ETL, dashboards e KPIs; SQL, SQL Server, Python (pandas, numpy, Plotly, Streamlit), Java e Google Apps Script; Git e GitHub; Zendesk e Trello.
+Cargos que busca: Analista de Dados/BI (júnior ou pleno), Analista de Automação de Processos/RPA (júnior), Desenvolvedora Júnior em Python, JavaScript e Apps Script, e Analista de Risco e Prevenção a Fraude (júnior ou pleno). Remoto, híbrido ou presencial em BH; CLT ou PJ. Também faz projetos freelance. Sobre ela: é de Belo Horizonte; antes de dados viajou como nômade fazendo voluntariado; gosta de viajar, de trabalhos manuais e de aprender ferramentas novas; fez o próprio site em HTML, CSS e JavaScript.
+Competências: HTML, CSS e JavaScript; Power BI, DAX, Power Query, Excel avançado, ETL, dashboards e KPIs; SQL, SQL Server, Python (pandas, numpy, Plotly, Streamlit), Java e Google Apps Script; Git e GitHub; Zendesk e Trello.
 Experiência:
 - FlyNow Corporativo (agência de turismo), Analista de Operações e Sucesso do Cliente, mai/2026 até hoje: ferramentas internas em Google Apps Script (controle de vendas, plano de sucesso do cliente), feitas com apoio de IA; automação de relatórios e rotinas; jornada do cliente, reativação e recompra; operação da emissão ao pós-venda.
 - Maxtrack (rastreamento veicular, telemetria e IoT), Analista de Suporte Júnior, jul/2025 a dez/2025, Nova Lima, em paralelo à Open Gaming: análise de logs e dados de GPS, CAN, sensores e câmeras; investigação de falhas com diagnóstico remoto.
