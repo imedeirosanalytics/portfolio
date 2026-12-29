@@ -228,8 +228,8 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:13px;display:flex;
       </div>
     </div>
     <dl class="facts" aria-label="Resumo para recrutadores">
-      <div><dt>Cargos que busco</dt><dd><ul class="roles"><li>Analista de Dados / BI</li><li>Analista de Automação de Processos (RPA)</li><li>Desenvolvedora Júnior · Python, JavaScript e Apps Script</li><li>Analista de Risco e Prevenção a Fraude</li></ul></dd></div>
-      <div><dt>Onde</dt><dd>Belo Horizonte · remoto, híbrido ou presencial · CLT ou PJ</dd></div>
+      <div><dt>Cargos que busco</dt><dd><ul class="roles"><li>Analista de Dados / BI</li><li>Analista de Automação de Processos (RPA)</li><li>Desenvolvedora Júnior · Python, JavaScript e Apps Script</li></ul></dd></div>
+      <div><dt>Onde</dt><dd>Belo Horizonte · remoto para todo o Brasil; híbrido ou presencial na Grande BH · CLT ou PJ</dd></div>
       <div><dt>Formação</dt><dd>Análise e Desenvolvimento de Sistemas · Una · 2025</dd></div>
       <div><dt>Idiomas</dt><dd>Português nativo · inglês e espanhol básicos</dd></div>
       <div><dt>Contato</dt><dd><a href="#contato">E-mail, WhatsApp, LinkedIn e GitHub</a></dd></div>
@@ -416,8 +416,8 @@ const Q=[
  {b:'Ferramentas e onde usei',sql:"SELECT ferramenta, onde_usei\n  FROM habilidades\n ORDER BY area;",cols:['ferramenta','onde_usei'],rows:[['Power BI · DAX · Power Query','Dashboards de risco e fraude (Open Gaming); projeto de vendas B2B'],['SQL · SQL Server','Consultas e extração de dados; detector de fraudes (jan/2027)'],['Python · pandas','Dashboard da confeitaria: RFM e previsão de vendas'],['Google Apps Script','Ferramentas internas e automações (FlyNow)'],['Excel avançado','Planilhas e KPIs do pós-venda (MaxMilhas)'],['Zendesk · Trello','Chamados e demandas de pós-venda']]},
  {b:'Experiência, da mais recente',sql:"SELECT empresa, cargo, periodo\n  FROM experiencia\n ORDER BY inicio DESC;",cols:['empresa','cargo','periodo'],rows:[['FlyNow Corporativo','Analista de Operações e Sucesso do Cliente','mai/2026 – atual'],['Maxtrack','Analista de Suporte Júnior','jul/2025 – dez/2025'],['Open Gaming','Analista de Performance, Risco e Fraude','mar/2025 – mai/2026'],['Open Gaming','Analista de Operações – Suporte a Afiliados','mai/2024 – mar/2025'],['MaxMilhas','Técnico de Atendimento e Vendas','mai/2022 – mai/2024'],['Gi Group','Assistente Administrativo','fev/2022 – mai/2022']]},
  {b:'Achados dos projetos',sql:"SELECT projeto, achado\n  FROM projetos p\n  JOIN achados a USING (projeto_id)\n WHERE a.destaque;",cols:['projeto','achado'],rows:[['confeitaria','Resposta em até 5 min: 68% das conversas viram pedido'],['confeitaria','iFood: 37% dos pedidos, 17% do que sobra'],['vendas_b2b','Desconto de 15% derruba a margem sem aumentar volume'],['vendas_b2b','3 clientes concentram 31,7% da receita']]},
- {b:'Risco e fraude',sql:"SELECT atividade\n  FROM atividades\n WHERE area = 'risco e fraude';",cols:['atividade'],rows:[['Análise de grandes volumes de dados para identificar padrões, desvios e riscos'],['Criação e acompanhamento de dashboards em Power BI'],['Análise de transações e comportamentos para prevenir perdas e fraudes']]},
- {b:'Cargos que busco',sql:"SELECT cargo, nivel, prova\n  FROM cargos_alvo\n ORDER BY prioridade;",cols:['cargo','nivel','prova'],rows:[['Analista de Dados / BI','júnior · pleno','Power BI com DAX; dashboard em Python'],['Analista de Automação (RPA)','júnior','Apps Script na FlyNow; Python'],['Desenvolvedora Júnior','júnior','Este site; app em Streamlit'],['Analista de Risco e Fraude','júnior · pleno','Open Gaming, mar/2025 a mai/2026']]}
+ {b:'Na Open Gaming',sql:"SELECT atividade\n  FROM atividades\n WHERE empresa = 'Open Gaming';",cols:['atividade'],rows:[['Análise de grandes volumes de dados para identificar padrões, desvios e riscos'],['Criação e acompanhamento de dashboards em Power BI'],['Análise de transações e comportamentos para prevenir perdas e fraudes']]},
+ {b:'Cargos que busco',sql:"SELECT cargo, nivel, prova\n  FROM cargos_alvo\n ORDER BY prioridade;",cols:['cargo','nivel','prova'],rows:[['Analista de Dados / BI','júnior · pleno','Power BI com DAX; dashboard em Python'],['Analista de Automação (RPA)','júnior','Apps Script na FlyNow; Python'],['Desenvolvedora Júnior','júnior','Este site; app em Streamlit']]}
 ];
 let typing;
 function run(i){
@@ -447,7 +447,7 @@ document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()
 
 /* ---------- assistant ---------- */
 const CV_TXT=`Isabela Medeiros de Araujo. Analista de dados e automação. Belo Horizonte, MG. E-mail imedeiros.analytics@gmail.com. LinkedIn linkedin.com/in/isabela-medeiros-de-araujo. GitHub github.com/imedeirosanalytics.
-Cargos que busca: Analista de Dados/BI (júnior ou pleno), Analista de Automação de Processos/RPA (júnior), Desenvolvedora Júnior em Python, JavaScript e Apps Script, e Analista de Risco e Prevenção a Fraude (júnior ou pleno). Remoto, híbrido ou presencial em BH; CLT ou PJ. Também faz projetos freelance de dashboards, automações, planilhas e análises. Sobre ela: é de Belo Horizonte; antes de dados viajou como nômade fazendo voluntariado; gosta de viajar, de trabalhos manuais e de aprender ferramentas novas; fez este site em HTML, CSS e JavaScript.
+Cargos que busca: Analista de Dados/BI (júnior ou pleno), Analista de Automação de Processos/RPA (júnior) e Desenvolvedora Júnior em Python, JavaScript e Apps Script. Remoto em qualquer lugar do Brasil; híbrido ou presencial só na região metropolitana de Belo Horizonte (BH, Contagem, Betim e cidades vizinhas); CLT ou PJ. Também faz projetos freelance de dashboards, automações, planilhas e análises. Sobre ela: é de Belo Horizonte; antes de dados viajou como nômade fazendo voluntariado; gosta de viajar, de trabalhos manuais e de aprender ferramentas novas; fez este site em HTML, CSS e JavaScript.
 Competências: Power BI, DAX, Power Query, Excel avançado, ETL, dashboards e KPIs; SQL, SQL Server, Python (pandas, numpy, Plotly, Streamlit), Java e Google Apps Script; Git e GitHub; Zendesk e Trello.
 Experiência:
 - FlyNow Corporativo (agência de turismo), Analista de Operações e Sucesso do Cliente, mai/2026 até hoje: ferramentas internas em Google Apps Script (controle de vendas, plano de sucesso do cliente), feitas com apoio de IA; automação de relatórios e rotinas; jornada do cliente, reativação e recompra; operação da emissão ao pós-venda.
@@ -469,8 +469,8 @@ const CANNED={
  'Ela tem experiência com Power BI?':'Sim. Na Open Gaming, ela criou e acompanhou dashboards em Power BI para performance, risco e fraude. No portfólio, o projeto de vendas B2B mostra modelo em estrela, medidas em DAX e versionamento em PBIP.',
  'Que automações ela já fez?':'Na FlyNow, ela criou ferramentas internas em Google Apps Script, como um controle de vendas e um plano de sucesso do cliente, e automatizou relatórios e rotinas operacionais.',
  'Ela sabe SQL e Python?':'Sim. Ela usa SQL e SQL Server para consultas e extração de dados, e Python com pandas no dashboard da confeitaria, que tem segmentação de clientes e previsão de vendas. O próximo projeto dela, em janeiro, junta Python e SQL.',
- 'Para quais cargos ela está disponível?':'Ela busca vagas de Analista de Dados ou BI, Analista de Automação de Processos, Desenvolvedora Júnior em Python, JavaScript e Apps Script, e Analista de Risco e Prevenção a Fraude, área em que trabalhou na Open Gaming.',
- 'Ela aceita trabalho remoto?':'Sim. Ela está em Belo Horizonte e aceita vagas remotas, híbridas ou presenciais na região, em CLT ou PJ.'
+ 'Para quais cargos ela está disponível?':'Ela busca vagas de Analista de Dados ou BI, Analista de Automação de Processos e Desenvolvedora Júnior em Python, JavaScript e Apps Script.',
+ 'Ela aceita trabalho remoto?':'Sim. Ela mora em Belo Horizonte e aceita vagas remotas de empresas de todo o Brasil. Para híbrido ou presencial, só na região metropolitana de BH. CLT ou PJ.'
 };
 const SUG=Object.keys(CANNED);
 let hist=[],sample=null,busy=false,ctrl;
